@@ -5,7 +5,7 @@
 **Alcance principal:** 151 Pokémon de la primera generación (Kanto, IDs 1–151).  
 **Fuente oficial:** [PokéAPI v2](https://pokeapi.co/). No requiere API Key.
 
-> Este repositorio documenta la solución desarrollada para la **Prueba Técnica de Selección: Especialista en Extracción de Datos (ETL) y Visualización en Power BI**. Se distinguen los requisitos del enunciado, las funcionalidades observadas y los puntos que aún deben verificarse en el archivo `.pbix`.
+> Este repositorio documenta la solución desarrollada para la **Prueba Técnica de Selección: Especialista en Extracción de Datos (ETL) y Visualización en Power BI**.
 
 ## 1. Objetivo
 
