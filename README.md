@@ -155,7 +155,7 @@ Página auxiliar de información contextual diseñada para mostrar la cadena evo
 
 ## 07. Entregables
 
-1. `main.py` u otro código fuente de extracción.
+1. `main.py`
 2. `Datos_Pokemon_Gen1.xlsx`.
 3. `poke.pbix` editable.
 
